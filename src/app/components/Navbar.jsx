@@ -3,7 +3,7 @@
 import React from "react";
 
 export default function Navbar() {
-  const logoUrl = process.env.NEXT_PUBLIC_LOGO_URL || "/logo.png";
+  const logoUrl = process.env.NEXT_PUBLIC_LOGO_URL;
   const theme = "var(--theme-color)";
 
   // Simple scroll link handler
